@@ -1,0 +1,7 @@
+ultralytics==8.0.0
+opencv-python==4.8.0.74
+pyautogui==0.9.54
+keyboard==0.13.5
+numpy==2.2.6
+torch==2.0.0
+torchvision==0.15.0
