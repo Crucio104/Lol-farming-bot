@@ -32,6 +32,10 @@ The model is not optimized for other lanes (top, bot, jungle) or for champion co
 - Windows OS (for pyautogui and keyboard support)
 - 1920x1080 screen resolution (or adjust coordinates accordingly)
 
+## Model Download
+
+- Scarica il file `best.pt` da: https://huggingface.co/Crucio104/Lol-bot — questo è il link dove trovare il modello `best.pt`
+
 ## Installation
 
 1. Clone the repository
